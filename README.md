@@ -25,13 +25,12 @@
 <td width="55%" valign="top">
  
 ```js
-const developer = {
-  name: "Nirmal Dahal",
-  address: "Nepal 🇳🇵",
-  phone: "+977-9824026688",
-  funFact: "I turn coffee into code ☕",
-  lookingFor: "Collaboration & learning opportunities",
-};
+  Name: Nirmal Dahal
+  Address: Kankai-1, Surunga, Nepal 🇳🇵
+  Phone: +977-9824026688
+  Fun Fact: I turn coffee into code ☕
+  Looking For: Collaboration & learning opportunities
+
 ```
  
 </td>
